@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maxillofacial Surgical Inventory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Oral & Maxillofacial Inventory System</h1>
+    
+    <div class="form-container">
+        <div class="input-group">
+            <input type="text" id="toolName" list="instrumentList" placeholder="Search Instrument...">
+            <datalist id="instrumentList">
+                <option value="Bone Rongeur">
+                <option value="Periosteal Elevator">
+                <option value="Extraction Forceps">
+                <option value="Molt Mouth Gag">
+                <option value="Osteotome">
+                <option value="Titanium Mini Plate">
+                <option value="Wire Cutter">
+                <option value="Needle Holder">
+                <option value="Scalpel Handle #3">
+                <option value="Dental Drill Bit">
+                <option value="Cheek Retractor">
+                <option value="Bone File">
+                <option value="Hemostat">
+                <option value="Tissue Forceps">
+            </datalist>
+        </div>
+
+        <input type="number" id="quantity" placeholder="Qty">
+
+        <select id="status">
+            <option value="Sterilized">Sterilized</option>
+            <option value="In-Use">In-Use</option>
+            <option value="Dirty">Needs Cleaning</option>
+        </select>
+
+        <div class="date-group">
+            <label for="lastDate" style="font-size: 12px; color: #7f8c8d;">Last Sterilized:</label>
+            <input type="date" id="lastDate">
+        </div>
+
+        <button onclick="addTool()">Add to Inventory</button>
+    </div>
+
+    <table id="inventoryTable">
+        <thead>
+            <tr>
+                <th>Instrument Name</th>
+                <th>Quantity</th>
+                <th>Status</th>
+                <th>Last Sterilized</th>
+                <th>Safety Alert</th>
+            </tr>
+        </thead>
+        <tbody>
+            </tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>

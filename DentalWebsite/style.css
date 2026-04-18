@@ -1,0 +1,236 @@
+/* =========================================================
+   1. The Core Creative Interface (Surgery Background)
+   ========================================================= */
+body {
+    font-family: 'Avenir', 'Helvetica Neue', Arial, sans-serif;
+    color: #ecf0f1; /* Crisp clinical white/grey */
+    margin: 0;
+    padding: 30px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    position: relative;
+    /* Deep blue hospital gradient to set the sterile tone */
+    background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+}
+
+/* Fixed background image of high-tech surgical instruments */
+body::after {
+    content: "";
+    /* Placeholder for the creative image (change the URL for a specific photo if desired) */
+    background-image: url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=2080&auto=format&fit=crop'); 
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.18; /* Very subtle to keep text clear */
+    z-index: -1;
+    filter: brightness(1.2) contrast(1.1); /* Slight boost to make steel glint */
+}
+
+/* 2. Floating Title - Modern "Digital Dashboard" Look */
+h1 {
+    text-align: center;
+    color: #ecf0f1;
+    font-weight: 300;
+    margin: 40px 0;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-shadow: 0 4px 15px rgba(52, 152, 219, 0.6); /* Blue glow for surgical accent */
+    border-bottom: 1px solid rgba(52, 152, 219, 0.4);
+    display: inline-block;
+    padding-bottom: 10px;
+    width: 100%;
+}
+
+/* =========================================================
+   3. The "Glass-morphism" User Interface (The Logic HUD)
+   ========================================================= */
+.form-container {
+    /* Highly transparent back with blur for the floating HUD effect */
+    background: rgba(44, 62, 80, 0.85); 
+    backdrop-filter: blur(12px); /* Blurs the instruments behind the form */
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Minimalist outline */
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4); /* Heavy drop shadow for depth */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 60px;
+    align-items: center;
+}
+
+/* Modern, flat inputs that glow on focus */
+input, select, button {
+    padding: 14px 18px;
+    border: 1px solid rgba(236, 240, 241, 0.2); /* Thin, nearly invisible line */
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.4s ease;
+    background: rgba(255, 255, 255, 0.08); /* Semi-transparent input fill */
+    color: #ecf0f1;
+}
+
+/* Surgical steel placeholder text color */
+input::placeholder {
+    color: #7f8c8d;
+    opacity: 0.7;
+}
+
+/* High-tech glow on input selection */
+input:focus, select:focus {
+    border-color: #3498db;
+    background: rgba(52, 152, 219, 0.15); /* Slight blue fill */
+    box-shadow: 0 0 15px rgba(52, 152, 219, 0.4);
+}
+
+/* Specific styling for the Search/Tool input */
+#toolName {
+    width: 280px;
+    font-weight: 600;
+}
+
+/* "Action Button" styling */
+button {
+    background-color: #3498db; /* Clinical blue */
+    color: white;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+button:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px); /* Slight lift animation */
+    box-shadow: 0 10px 20px rgba(52, 152, 219, 0.6);
+}
+
+/* Styling the HTML5 Date picker */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1); /* Makes the calendar icon white */
+    cursor: pointer;
+}
+
+/* =========================================================
+   4. The Analytical Inventory Table
+   ========================================================= */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: rgba(44, 62, 80, 0.95); /* Deep charcoal blue-grey */
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5); /* Deep shadow */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+th {
+    background-color: rgba(52, 152, 219, 0.3); /* Transparent Surgical Blue header */
+    color: #ecf0f1;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 13px;
+    padding: 22px;
+    text-align: left;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 20px;
+    border-bottom: 1px solid rgba(236, 240, 241, 0.05); /* Very thin clinical separator */
+    font-size: 14px;
+    color: #ecf0f1;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Creative Hover Effect: Highlights the row with a surgical blue accent */
+tr:hover {
+    background-color: rgba(52, 152, 219, 0.1); 
+    cursor: default;
+}
+
+/* =========================================================
+   5. Smart Alerts & Modern Animations
+   ========================================================= */
+.safe {
+    color: #2ecc71; /* Clinical Green */
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.warning {
+    color: #f39c12; /* Safety Orange */
+    background-color: rgba(243, 156, 18, 0.1);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    border: 1px solid rgba(243, 156, 18, 0.3);
+}
+
+/* High-priority "Critical Alarm" Pulse animation for Biohazard/Low Stock */
+.danger {
+    color: #ecf0f1;
+    background-color: #e74c3c; /* Warning Red */
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    animation: criticalAlertPulse 1.8s infinite;
+    font-weight: bold;
+    border: 1px solid #c0392b;
+    box-shadow: 0 0 10px rgba(231, 76, 60, 0.5);
+}
+
+/* The creative pulsating alarm animation */
+@keyframes criticalAlertPulse {
+    0% {
+        box-shadow: 0 0 10px rgba(231, 76, 60, 0.5);
+        opacity: 1;
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(231, 76, 60, 0.9);
+        opacity: 0.9;
+    }
+    100% {
+        box-shadow: 0 0 10px rgba(231, 76, 60, 0.5);
+        opacity: 1;
+    }
+}
+/* --- Fix for Dropdown Visibility --- */
+
+/* 1. Make the main dropdown text dark so it's readable */
+select {
+    color: #2c3e50 !important; /* Deep dark blue/black */
+    background-color: white !important;
+}
+
+/* 2. Ensure all options are dark and clear */
+select option {
+    background-color: white;
+    color: #2c3e50;
+    padding: 10px;
+}
+
+/* 3. Specifically make the "Needs Cleaning" text Red */
+select option[value="Dirty"] {
+    color: #e74c3c !important; /* Surgical Red */
+    font-weight: bold;
+}
+
+/* 4. Fix for the hover state in the dropdown */
+select:focus {
+    background-color: #ffffff;
+    color: #2c3e50;
+}
